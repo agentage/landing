@@ -1,4 +1,4 @@
-import * as React from 'react';
+import type * as React from 'react';
 import { EDGE, GridWrap, HOT, LBL, M, MapDefs, NODE, S, T } from './memory-map-shared';
 
 // The OAuth 2.1 connect flow for the MCP server: the client hits the resource

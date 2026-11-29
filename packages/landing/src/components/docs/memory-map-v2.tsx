@@ -1,4 +1,4 @@
-import * as React from 'react';
+import type * as React from 'react';
 import { Chip, EDGE, GridWrap, HOT, LBL, M, MapDefs, NODE, S, T } from './memory-map-shared';
 
 // Variant 2: horizontal flow - actors left, surfaces mid, memory panel right.

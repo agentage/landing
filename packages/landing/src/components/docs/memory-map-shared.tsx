@@ -1,4 +1,4 @@
-import * as React from 'react';
+import type * as React from 'react';
 
 // Shared SVG bits for the overview memory-map variants: brand icon defs
 // (prefixed ids so several variants can coexist on one page) + style constants
