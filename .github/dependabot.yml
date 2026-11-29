@@ -5,10 +5,8 @@ updates:
     directory: /
     schedule:
       interval: daily
-      time: '16:07'
+      time: '01:07'
       timezone: Etc/UTC
-    assignees:
-      - vreshch
     open-pull-requests-limit: 10
     ignore:
       # typescript-eslint peer-caps typescript <6.1.0 - drop when it supports 7.x
@@ -23,10 +21,8 @@ updates:
     directory: /
     schedule:
       interval: daily
-      time: '16:07'
+      time: '01:07'
       timezone: Etc/UTC
-    assignees:
-      - vreshch
     open-pull-requests-limit: 5
     groups:
       all-actions:
@@ -37,10 +33,8 @@ updates:
     directory: /
     schedule:
       interval: daily
-      time: '16:07'
+      time: '01:07'
       timezone: Etc/UTC
-    assignees:
-      - vreshch
     open-pull-requests-limit: 5
     groups:
       all-docker:
